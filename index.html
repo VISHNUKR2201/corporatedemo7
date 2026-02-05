@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stackly - Giving Future to your Investment</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <div class="top-left">
+                    <span><i class="fas fa-envelope"></i> info@stackly.com</span>
+                    <span><i class="fas fa-map-marker-alt"></i> 123 Business St, NY</span>
+                </div>
+                <div class="top-right">
+                    <div class="social-links">
+                        <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                        <a href="404.html"><i class="fab fa-twitter"></i></a>
+                        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sticky Navbar -->
+        <div class="sticky-header">
+            <div class="container header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="org-logos_324746.webp" alt="stackly logo">
+                    </a>
+                </div>
+
+                <!-- Main Nav -->
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="404.html">Services</a></li>
+                        <li><a href="404.html">Projects</a></li>
+                        <li><a href="404.html">Blog</a></li>
+                        <li><a href="404.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-right">
+                    <div class="support-contact">
+                        <div class="icon-box">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-info">
+                            <span>Contact for support</span>
+                            <strong>098 6650 4085</strong>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Toggle -->
+                    <div class="mobile-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Dropdown -->
+            <div class="mobile-menu-overlay">
+                <div class="mobile-menu-content">
+                    <div class="mobile-menu-header">
+                        <div class="logo">
+                            <a href="404.html">
+                                <img src="org-logos_324746.webp" alt="stackly logo">
+                            </a>
+                        </div>
+                        <div class="close-menu"><i class="fas fa-times"></i></div>
+                    </div>
+                    <ul class="mobile-nav-links">
+                        <li><a href="404.html">Home</a></li>
+                        <li><a href="404.html">Services</a></li>
+                        <li><a href="404.html">Projects</a></li>
+                        <li><a href="404.html">Blog</a></li>
+                        <li><a href="404.html">Contact</a></li>
+                    </ul>
+                    <div class="mobile-menu-footer">
+                        <p>Contact for support</p>
+                        <strong>098 6650 4085</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1 class="reveal fade-up">Giving Future to your Investment</h1>
+                <div class="play-btn reveal zoom-in">
+                    <i class="fas fa-play"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overlapping Ribbon -->
+        <div class="ribbon-container container">
+            <div class="feature-cards">
+                <div class="card reveal slide-left" style="--delay: 0.1s">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Best Financial Advice</h3>
+                    <a href="404.html" class="read-more">Read More</a>
+                </div>
+                <div class="card reveal slide-left" style="--delay: 0.2s">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Authorised Finance Brand</h3>
+                    <a href="404.html" class="read-more">Read More</a>
+                </div>
+                <div class="card reveal slide-left" style="--delay: 0.3s">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Comprehensive Advices</h3>
+                    <a href="404.html" class="read-more">Read More</a>
+                </div>
+                <div class="card reveal slide-left" style="--delay: 0.4s">
+                    <i class="fas fa-search-dollar"></i>
+                    <h3>Monitoring & Review</h3>
+                    <a href="404.html" class="read-more">Read More</a>
+                </div>
+                <div class="card reveal slide-left" style="--delay: 0.5s">
+                    <i class="fas fa-percentage"></i>
+                    <h3>The Tax Advantages</h3>
+                    <a href="404.html" class="read-more">Read More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Explore Solutions -->
+        <section id="services" class="explore-solutions">
+            <div class="container">
+                <div class="section-title reveal fade-up">
+                    <h2>Explore Solutions</h2>
+                </div>
+                <div class="service-grid">
+                    <div class="service-card reveal fade-up" style="--delay: 0.1s">
+                        <img src="13.webp" alt="Estate Planning">
+                        <div class="overlay-box">
+                            <h3>Estate Planning</h3>
+                            <a href="404.html" class="read-more" style="color: var(--primary-red);">Learn More <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-card reveal fade-up" style="--delay: 0.3s">
+                        <img src="11.webp" alt="Retirement Plan">
+                        <div class="overlay-box">
+                            <h3>Retirement Plan</h3>
+                            <a href="404.html" class="read-more" style="color: var(--primary-red);">Learn More <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-card reveal fade-up" style="--delay: 0.5s">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&fm=webp&fit=crop&w=800&q=80"
+                            alt="Tax Planning">
+                        <div class="overlay-box">
+                            <h3>Tax Planning</h3>
+                            <a href="404.html" class="read-more" style="color: var(--primary-red);">Learn More <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter -->
+        <section class="success-stats">
+            <div class="container stats-grid">
+                <div class="stat-item reveal zoom-in" style="--delay: 0.1s">
+                    <h3 class="counter" data-target="350">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item reveal zoom-in" style="--delay: 0.3s">
+                    <h3 class="counter" data-target="500">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item reveal zoom-in" style="--delay: 0.5s">
+                    <h3 class="counter" data-target="750">0</h3>
+                    <p>Team Experts</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profit Graph -->
+        <section class="profit-graph">
+            <div class="container">
+                <div class="section-title reveal fade-up">
+                    <h2>Market Profit Graph</h2>
+                </div>
+                <div class="graph-container reveal zoom-in">
+                    <canvas id="profitChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section id="contact" class="quote-section">
+            <div class="container quote-wrapper">
+                <div class="quote-text reveal slide-left">
+                    <span class="sub-title">Get A Quote</span>
+                    <h2 class="title">Ready to help you for your business solution.</h2>
+                    <p class="desc">We provide the best financial solutions for your business growth. Our experts are
+                        always ready to help you.</p>
+                </div>
+                <div class="quote-form reveal slide-right">
+                    <div class="form-header">
+                        <h3>Request A Free Quote</h3>
+                        <p>Fill out the form below and we'll get back to you shortly.</p>
+                    </div>
+                    <form action="404.html" method="GET">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> Full Name</label>
+                                <input type="text" placeholder="e.g. John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope"></i> Email Address</label>
+                                <input type="email" placeholder="e.g. john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> Phone Number</label>
+                                <input type="text" placeholder="e.g. +1 234 567 890" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-list"></i> Subject</label>
+                                <select required>
+                                    <option value="" disabled selected>Choose a Service</option>
+                                    <option>Financial Advice</option>
+                                    <option>Tax Planning</option>
+                                    <option>Estate Planning</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label><i class="fas fa-comment"></i> Your Message</label>
+                            <textarea placeholder="Tell us more about your needs..." rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-red btn-block">Submit Now <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Map -->
+        <section class="testimonials-map">
+            <div class="container map-content">
+                <div class="section-title reveal fade-up">
+                    <h2 style="color: white;">Trust Us</h2>
+                </div>
+                <div class="dots-container reveal zoom-in">
+                    <!-- Sample Map Dots -->
+                    <div class="dot" style="top: 20%; left: 30%;"></div>
+                    <div class="dot" style="top: 40%; left: 50%;"></div>
+                    <div class="dot" style="top: 60%; left: 20%;"></div>
+                    <div class="dot" style="top: 30%; left: 80%;"></div>
+                    <div class="dot" style="top: 70%; left: 70%;"></div>
+                </div>
+                <div class="testimonial-cards reveal fade-up"
+                    style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                    <div class="testimonial-card">
+                        <p>"The best financial services I have ever experienced. Professional team and great results."
+                        </p>
+                        <strong>- Michael Chen</strong>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"They helped me plan my retirement perfectly. I feel very secure with my future investments."
+                        </p>
+                        <strong>- Sarah Johnson</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-title reveal fade-up">
+                    <h2>Our Recent Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card reveal zoom-in" style="--delay: 0.1s">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&fm=webp&fit=crop&w=800&q=80"
+                            alt="Project 1">
+                        <div class="project-info">
+                            <h3>Financial Growth</h3>
+                            <p>Investment Strategy</p>
+                        </div>
+                    </div>
+                    <div class="project-card reveal zoom-in" style="--delay: 0.2s">
+                        <img src="5.webp" alt="Project 2">
+                        <div class="project-info">
+                            <h3>Market Analysis</h3>
+                            <p>Resource Planning</p>
+                        </div>
+                    </div>
+                    <div class="project-card reveal zoom-in" style="--delay: 0.3s">
+                        <img src="11.webp" alt="Project 3">
+                        <div class="project-info">
+                            <h3>Business Audit</h3>
+                            <p>Strategic Advice</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog-section">
+            <div class="container">
+                <div class="section-title reveal fade-up">
+                    <h2>Latest Insights</h2>
+                </div>
+                <div class="blog-grid">
+                    <div class="blog-image-card reveal fade-up" style="--delay: 0.1s">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&fm=webp&fit=crop&w=800&q=80"
+                            alt="Blog 1">
+                        <div class="blog-date">25 Jun</div>
+                        <div class="blog-content">
+                            <h3>Tax saving tips for 2024</h3>
+                            <a href="404.html">Read More <i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="blog-image-card reveal fade-up" style="--delay: 0.2s">
+                        <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?ixlib=rb-1.2.1&fm=webp&fit=crop&w=800&q=80"
+                            alt="Blog 2">
+                        <div class="blog-date">20 Jun</div>
+                        <div class="blog-content">
+                            <h3>Investment strategies for growth</h3>
+                            <a href="404.html">Read More <i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="blog-image-card reveal fade-up" style="--delay: 0.3s">
+                        <img src="8.webp" alt="Blog 3">
+                        <div class="blog-date">15 Jun</div>
+                        <div class="blog-content">
+                            <h3>Market analysis & future trends</h3>
+                            <a href="404.html">Read More <i class="fas fa-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col about-col">
+                <div class="logo footer-logo">
+                    <a href="404.html">
+                        <img src="org-logos_324746.webp" alt="stackly logo">
+                    </a>
+                </div>
+                <p>Providing world-class financial solutions for over 20 years. We empower businesses to reach their
+                    full potential through strategic planning.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+                    <a href="404.html"><i class="fab fa-twitter"></i></a>
+                    <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="404.html"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="404.html">Home</a></li>
+                    <li><a href="404.html">Services</a></li>
+                    <li><a href="404.html">Projects</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services -->
+            <div class="footer-col services-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="404.html">Financial Advice</a></li>
+                    <li><a href="404.html">Tax Planning</a></li>
+                    <li><a href="404.html">Estate Planning</a></li>
+                    <li><a href="404.html">Retirement Plan</a></li>
+                    <li><a href="404.html">Market Analysis</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact -->
+            <div class="footer-col contact-col">
+                <h3>Contact Info</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>123 Business Avenue, Financial District, New York, NY 10001, USA</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <p>098 6650 4085</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>info@stackly.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 stackly Company. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
